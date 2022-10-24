@@ -4,6 +4,8 @@
 [PostmanCollections.zip](https://github.com/lmaero/MISW4204-CloudConversionTool/files/9847572/PostmanCollections.zip)
 
 # Documentación API (Postman)
+La siguiente documentación no contiene los casos de prueba, para descargar la colección completa use el archivo comprimido del enlace superior.
+[Documentación de Postman](https://documenter.getpostman.com/view/16367637/2s84LGWEu6)
 
 # Pruebas API (Postman)
 
