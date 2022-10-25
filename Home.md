@@ -12,5 +12,5 @@
 ## Backend
 [GitHub repository](https://github.com/lmaero/MISW4204-CloudConversionTool)
 
-## Release v1.2.0
+### Releases
 [v1.2.0](https://github.com/lmaero/MISW4204-CloudConversionTool/releases/tag/v1.2.0)
