@@ -39,7 +39,7 @@ realizar dicha operación. Cuando el archivo se termina de procesar se debe noti
 
 10. (5%) Colecciones, documentación y escenarios de pruebas en POSTMAN.
 
-# Arquitectura Inicial
+# Arquitectura Inicial - Entrega 1
 
 ## Modelo de contexto
 ![ContextDiagram](https://user-images.githubusercontent.com/60992168/197397956-19eb084e-48cf-483c-a39a-bc70e3e9b48a.jpg)
@@ -52,3 +52,17 @@ realizar dicha operación. Cuando el archivo se termina de procesar se debe noti
 
 ## Modelo de Componentes
 ![Component Diagram](https://user-images.githubusercontent.com/60992168/197397990-b7925feb-d721-4735-9057-a87dec7902e3.jpg)
+
+# Arquitectura Despliegue Básico en Nube Pública - Entrega 2
+
+## Modelo de contexto
+![ContextDiagram](https://user-images.githubusercontent.com/60992168/199146816-0a2d6b4a-0d2a-4b34-b335-a14b063ec60d.jpg)
+
+## Modelo de dominio
+![Class Diagram](https://user-images.githubusercontent.com/60992168/199146803-480a9447-6703-4775-891e-87dc3f51ea6b.jpg)
+
+## Modelo de despliegue
+![Deployment Diagram](https://user-images.githubusercontent.com/60992168/199146824-0883b7c7-3db5-4e03-be3a-9dd43d1f62ff.jpg)
+
+## Modelo de Componentes
+![Component Diagram](https://user-images.githubusercontent.com/60992168/199146812-b9104cc7-fc32-4905-bdd5-1219c0d58d48.jpg)
