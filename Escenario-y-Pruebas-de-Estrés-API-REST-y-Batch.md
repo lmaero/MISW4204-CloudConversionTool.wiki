@@ -10,5 +10,13 @@
 ## Arquitectura, conclusiones y consideraciones
 [Arquitectura, conclusiones y consideraciones - Migracion a nube básica.pdf](https://github.com/lmaero/MISW4204-CloudConversionTool/files/9906640/Arquitectura.conclusiones.y.consideraciones.-.Migracion.a.nube.basica.pdf)
 
+# Tercera prueba - Maquina virtual en la nube con auto escalamiento
+## Escenario y pruebas de estrés
+[Escenario y Pruebas de Estrés API REST y Batch - Escalabilidad en nube pública.pdf](https://github.com/lmaero/MISW4204-CloudConversionTool/files/10008850/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.-.Escalabilidad.en.nube.publica.pdf)
+
+
+## Arquitectura, conclusiones y consideraciones
+[Arquitectura, conclusiones y consideraciones - Escalabilidad en nube pública.pdf](https://github.com/lmaero/MISW4204-CloudConversionTool/files/10008851/Arquitectura.conclusiones.y.consideraciones.-.Escalabilidad.en.nube.publica.pdf)
+
 
 
