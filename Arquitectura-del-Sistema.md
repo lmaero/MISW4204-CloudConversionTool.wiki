@@ -62,11 +62,12 @@ realizar dicha operación. Cuando el archivo se termina de procesar se debe noti
 ![Class Diagram](https://user-images.githubusercontent.com/60992168/199146803-480a9447-6703-4775-891e-87dc3f51ea6b.jpg)
 
 ## Modelo de despliegue
-![Deployment Diagram](https://user-images.githubusercontent.com/26640034/201805511-b45d7a8c-a194-4b64-9609-8c0f9f1b15f7.jpeg)
+![Deployment Diagram](https://user-images.githubusercontent.com/26640034/201806033-2be0b0ec-7093-47cb-9a15-5a0c76851819.jpg)
 
 
 ## Modelo de Componentes
-![Components Diagram](https://user-images.githubusercontent.com/26640034/201805527-6082a9fb-1400-40e2-87bd-31f0d42c6624.jpeg)
+![Components Diagram](https://user-images.githubusercontent.com/26640034/201806073-d920cadd-de7a-4209-87a9-b4602dda5429.jpg)
+
 
 # Sistema de Conversión Cloud - Escalabilidad en la Capa Web - Entrega 3
 
