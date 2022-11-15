@@ -62,7 +62,8 @@ realizar dicha operación. Cuando el archivo se termina de procesar se debe noti
 ![Class Diagram](https://user-images.githubusercontent.com/60992168/199146803-480a9447-6703-4775-891e-87dc3f51ea6b.jpg)
 
 ## Modelo de despliegue
-![Deployment Diagram](https://user-images.githubusercontent.com/60992168/199146824-0883b7c7-3db5-4e03-be3a-9dd43d1f62ff.jpg)
+![Deployment Diagram](https://user-images.githubusercontent.com/26640034/201805511-b45d7a8c-a194-4b64-9609-8c0f9f1b15f7.jpeg)
+
 
 ## Modelo de Componentes
-![Component Diagram](https://user-images.githubusercontent.com/60992168/199146812-b9104cc7-fc32-4905-bdd5-1219c0d58d48.jpg)
+![Components Diagram](https://user-images.githubusercontent.com/26640034/201805527-6082a9fb-1400-40e2-87bd-31f0d42c6624.jpeg)
