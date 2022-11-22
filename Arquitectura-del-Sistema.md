@@ -93,7 +93,8 @@ realizar dicha operación. Cuando el archivo se termina de procesar se debe noti
 ![Class Diagram](https://user-images.githubusercontent.com/60992168/199146803-480a9447-6703-4775-891e-87dc3f51ea6b.jpg)
 
 ## Modelo de despliegue
-![Deployment Diagram]()
+
+<img width="850" alt="Deployment Diagram" src="https://user-images.githubusercontent.com/26640034/203214698-a52d88f0-ed51-4871-b92d-c8d819d91151.png">
 
 
 ## Modelo de Componentes
